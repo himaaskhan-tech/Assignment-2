@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Header with Sign In / Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="main-header">
+    <div class="logo">
+     <img src="Assets/Images/HAK.jpeg" alt="Logo">
+    </div>
+
+    <nav class="navbar">
+      <a href="">Home</a>
+      <a href="">About</a>
+      <a href="">Services</a>
+      <a href="">Contact Us</a>
+    </nav>
+
+    <div class="auth-buttons">
+      <label for="signin">Sign In</label>
+      <label for="signup">Sign Up</label>
+    </div>
+  </header>
+
+
+  <!-- Radio Buttons for Toggling Forms -->
+
+  <input type="radio" name="tab" id="signin" checked>
+  <input type="radio" name="tab" id="signup">
+
+
+  <!-- Forms Container -->
+
+  <div class="form-container">
+
+    
+    <!-- Sign In Form -->
+
+    <form class="signin-form">
+      <h1>Sign In</h1>
+      <div class="form-group">
+        <input type="email" placeholder="Email" required>
+      </div>
+      <div class="form-group">
+        <input type="password" placeholder="Password" minlength="6" maxlength="12" required>
+      </div>
+      <button type="submit">Sign In</button>
+    </form>
+
+
+    <!-- Sign Up Form -->
+
+    <form class="signup-form">
+      <h1>Sign Up</h1>
+      <div class="form-group">
+        <input type="text" placeholder="Full Name" required>
+      </div>
+      <div class="form-group">
+        <input type="email" placeholder="Email" required>
+      </div>
+      <div class="form-group">
+        <input type="password" placeholder="Password" minlength="6" maxlength="12" required>
+      </div>
+      <div class="form-group">
+        <input type="password" placeholder="Confirm Password" minlength="6" maxlength="12" required>
+      </div>
+      <div class="form-group">
+        <label>Date of Birth</label>
+        <input type="date" required>
+      </div>
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+
+</body>
+</html>

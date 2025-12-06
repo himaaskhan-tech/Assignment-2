@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #b6c0c4;
+}
+
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #007bff;
+  padding: 10px 40px;
+  color: #fff;
+}
+
+.logo img {
+  width: 90px;
+  height: auto;
+}
+
+.navbar a {
+  color: rgb(252, 252, 252);
+  text-decoration: none ;
+  margin:  0 20px;
+  font-weight: bolder;
+}
+
+.auth-buttons label {
+  background: rgb(255, 255, 255);
+  color: #007bff;
+  padding: 7px   12px;
+  border-radius: 9px;
+  margin-left: 30px;
+  cursor: pointer;
+  font-weight: bolder;
+  transition: 0.3s;
+}
+.navbar a:hover {
+  text-decoration: underline;
+  color: #740202;
+}
+
+
+
+.auth-buttons label:hover {
+  background: #740202;
+}
+
+
+input[type="radio"] {
+  display:noNe;
+}
+
+
+.form-container {
+  width: 400px;
+  margin: 50px auto;
+  background: #eff2f3;
+  padding: 100px;
+  border-radius: 300px;
+  box-shadow: 0 0 15px rgb(0, 0, 0);
+}
+
+
+form {
+  display: none;
+}
+
+#signin:checked ~ .form-container .signin-form {
+  display: block;
+}
+#signup:checked ~ .form-container .signup-form {
+  display: block;
+}
+
+
+form h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #007bff;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #007bff;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+
+
